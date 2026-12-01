@@ -5,7 +5,7 @@
     <img src="assets/ink-today.png" width="100%" alt="今日山色 — today's ink landscape">
   </picture>
 </p>
-<p align="center"><sub><!-- CAPTION:START -->今日山色 · 2026-11-30 · a new ink landscape every morning, seeded by the date &nbsp;·&nbsp; 「谷鸟吟晴日，江猿啸晚风。」 李白<!-- CAPTION:END --></sub></p>
+<p align="center"><sub><!-- CAPTION:START -->今日山色 · 2026-12-02 · a new ink landscape every morning, seeded by the date &nbsp;·&nbsp; 「乍听得、鸦啼莺弄，惹起新愁无限。」 吕渭老<!-- CAPTION:END --></sub></p>
 
 ### Hi, I'm jk.
 
