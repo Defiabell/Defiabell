@@ -5,7 +5,7 @@
     <img src="assets/ink-today.png" width="100%" alt="今日山色 — today's ink landscape">
   </picture>
 </p>
-<p align="center"><sub><!-- CAPTION:START -->今日山色 · 2026-12-04 · a new ink landscape every morning, seeded by the date &nbsp;·&nbsp; 「十年无梦得还家，独立青峰野水涯。」 谢枋得<!-- CAPTION:END --></sub></p>
+<p align="center"><sub><!-- CAPTION:START -->今日山色 · 2026-12-05 · a new ink landscape every morning, seeded by the date &nbsp;·&nbsp; 「命随年欲尽，身与世俱忘；」 文天祥<!-- CAPTION:END --></sub></p>
 
 ### Hi, I'm jk.
 
