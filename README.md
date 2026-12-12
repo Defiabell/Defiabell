@@ -5,7 +5,7 @@
     <img src="assets/ink-today.png" width="100%" alt="今日山色 — today's ink landscape">
   </picture>
 </p>
-<p align="center"><sub><!-- CAPTION:START -->今日山色 · 2026-12-11 · a new ink landscape every morning, seeded by the date &nbsp;·&nbsp; 「小住京华，早又是，中秋佳节。」 秋瑾<!-- CAPTION:END --></sub></p>
+<p align="center"><sub><!-- CAPTION:START -->今日山色 · 2026-12-12 · a new ink landscape every morning, seeded by the date &nbsp;·&nbsp; 「屈子冤魂终古在，楚乡遗俗至今留。」 边贡<!-- CAPTION:END --></sub></p>
 
 ### Hi, I'm jk.
 
