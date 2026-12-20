@@ -5,7 +5,7 @@
     <img src="assets/ink-today.png" width="100%" alt="今日山色 — today's ink landscape">
   </picture>
 </p>
-<p align="center"><sub><!-- CAPTION:START -->今日山色 · 2026-12-19 · a new ink landscape every morning, seeded by the date &nbsp;·&nbsp; 「宁为百夫长，胜作一书生。」 杨炯<!-- CAPTION:END --></sub></p>
+<p align="center"><sub><!-- CAPTION:START -->今日山色 · 2026-12-20 · a new ink landscape every morning, seeded by the date &nbsp;·&nbsp; 「年年端午风兼雨，似为屈原陈昔冤。」 赵蕃<!-- CAPTION:END --></sub></p>
 
 ### Hi, I'm jk.
 
