@@ -5,7 +5,7 @@
     <img src="assets/ink-today.png" width="100%" alt="今日山色 — today's ink landscape">
   </picture>
 </p>
-<p align="center"><sub><!-- CAPTION:START -->今日山色 · 2026-12-21 · a new ink landscape every morning, seeded by the date &nbsp;·&nbsp; 「孤眠鸾帐里，枉劳魂梦，夜夜飞扬。」 佚名<!-- CAPTION:END --></sub></p>
+<p align="center"><sub><!-- CAPTION:START -->今日山色 · 2026-12-22 · a new ink landscape every morning, seeded by the date &nbsp;·&nbsp; 「花门楼前见秋草，岂能贫贱相看老。」 岑参<!-- CAPTION:END --></sub></p>
 
 ### Hi, I'm jk.
 
