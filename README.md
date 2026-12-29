@@ -5,7 +5,7 @@
     <img src="assets/ink-today.png" width="100%" alt="今日山色 — today's ink landscape">
   </picture>
 </p>
-<p align="center"><sub><!-- CAPTION:START -->今日山色 · 2026-12-28 · a new ink landscape every morning, seeded by the date &nbsp;·&nbsp; 「欲黄昏。雨打梨花深闭门。」 李重元<!-- CAPTION:END --></sub></p>
+<p align="center"><sub><!-- CAPTION:START -->今日山色 · 2026-12-29 · a new ink landscape every morning, seeded by the date &nbsp;·&nbsp; 「携手藕花湖上路。一霎黄梅细雨。」 朱淑真<!-- CAPTION:END --></sub></p>
 
 ### Hi, I'm jk.
 
