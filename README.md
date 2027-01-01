@@ -5,7 +5,7 @@
     <img src="assets/ink-today.png" width="100%" alt="今日山色 — today's ink landscape">
   </picture>
 </p>
-<p align="center"><sub><!-- CAPTION:START -->今日山色 · 2026-12-31 · a new ink landscape every morning, seeded by the date &nbsp;·&nbsp; 「西陆蝉声唱，南冠客思深。」 骆宾王<!-- CAPTION:END --></sub></p>
+<p align="center"><sub><!-- CAPTION:START -->今日山色 · 2027-01-01 · a new ink landscape every morning, seeded by the date &nbsp;·&nbsp; 「还与去年人，共藉西湖草。」 苏轼<!-- CAPTION:END --></sub></p>
 
 ### Hi, I'm jk.
 
